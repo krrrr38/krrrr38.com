@@ -4,7 +4,7 @@ description: Install node and vp from mise.toml, then install dependencies with 
 runs:
   using: composite
   steps:
-    - uses: jdx/mise-action@b44d12e7d0d8ee7461bb893e1b1993500433185b # v5.2.7
+    - uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5.9.1
       with:
         install_args: node github:voidzero-dev/vite-plus
     - name: Get pnpm store path
